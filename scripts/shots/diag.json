@@ -1,0 +1,22 @@
+{
+  "afterBootHash": "#/preview",
+  "hashAfterWait": "#/preview",
+  "canvasCount": 1,
+  "svgCount": 0,
+  "pageHostText": "🌊 水面预演\n\n自研二维波动引擎实时求解传播、浅化、破碎与壁面反射；WebGPU 自研水面渲染。可切到冲浪者视角跟着浪走，右侧为自动测量与安全监视。\n\n渲染初始化…\n-- FPS\n[初级] 初级课程 · 平推长涌\n[中级] 中级课程 · 阶梯排浪\n[高级] 高级课程 · 中心聚焦 A 字浪\n⏸ 暂停\n↺ 复位\n0.5× 速度\n1× 速度\n1.5× 速度\n2× 速度\n测量标记\n正在初始化 WebGPU 水面…\n高级课程 · 中心聚焦 A 字浪\n0.0s\n拖动跳转\n相机：\n🎥 轨道视角\n🗺 俯瞰\n🏄 冲浪者视角\n轨道视角下拖拽旋转 · 滚轮缩放\n📏 自动测量\n浪高实测（测量门中心线）\n—",
+  "navActive": "🌊水面预演",
+  "afterPoolClick": {
+    "hash": "#/pool",
+    "svg": 2,
+    "text": "🏊 池体建模\n\n按图纸录入池体平面尺寸与底坡剖面；引擎据此生成变水深传播、浅化与破碎。测试池为 24×12m、32 块推板。\n\n恢复出厂图纸\n💾 保存池体\n池体平面（俯视）\n推板 32 块 · 板宽 0.375m\n设计破碎/消浪区 12"
+  },
+  "afterPreviewClick": {
+    "hash": "#/preview",
+    "canvas": 1,
+    "kindBadge": "渲染初始化…"
+  },
+  "logs": [
+    "[warning] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+    "[warning] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127"
+  ]
+}

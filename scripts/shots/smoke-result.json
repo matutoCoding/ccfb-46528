@@ -1,0 +1,86 @@
+{
+  "url": "http://127.0.0.1:4176/",
+  "checks": [
+    {
+      "name": "全局 API 与启动播种完成",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "渲染器初始化",
+      "ok": true,
+      "detail": " Canvas2D"
+    },
+    {
+      "name": "预演实测浪高误差 ≤10%（快进 20s，当前课程）",
+      "ok": true,
+      "detail": "H实测=1.065 设定误差=6.5% 周期=4.38 破碎X=12.1"
+    },
+    {
+      "name": "自动测量产出（周期/波数/破碎/边缘）",
+      "ok": true,
+      "detail": "T=4.38 波数=3 breakX=12.125"
+    },
+    {
+      "name": "预演帧率 ≥45 FPS（无头软件渲染环境）",
+      "ok": true,
+      "detail": "HUD=49 FPS"
+    },
+    {
+      "name": "页面渲染 #/pool",
+      "ok": true,
+      "detail": "03-pool"
+    },
+    {
+      "name": "页面渲染 #/machine",
+      "ok": true,
+      "detail": "04-machine"
+    },
+    {
+      "name": "页面渲染 #/editor",
+      "ok": true,
+      "detail": "05-editor"
+    },
+    {
+      "name": "页面渲染 #/courses",
+      "ok": true,
+      "detail": "06-courses"
+    },
+    {
+      "name": "安全扫描（课程）产出报告",
+      "ok": true,
+      "detail": "安全检查通过"
+    },
+    {
+      "name": "超载程序触发安全报警（fail 报告）",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "metrics": {
+    "height": 1.0650577247142792,
+    "maxHeight": 1.173194169998169,
+    "period": 4.379399297536209,
+    "waveCount": 3,
+    "breakX": 12.125,
+    "breakDepth": 1.2462499999999999,
+    "measureX": 7,
+    "edgeHeights": {
+      "far": 0.12432863004505634,
+      "left": 1.2725082635879517,
+      "right": 1.2736696600914001,
+      "generator": 0.6896085843726331
+    },
+    "maxEta": 0.5944468258186907,
+    "heightErrorPct": 6.5057724714279175,
+    "periodErrorPct": -0.4681977832679792,
+    "edgeAlarm": false,
+    "simTime": 19.999999999999506
+  },
+  "fps": 49,
+  "renderer": " Canvas2D"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "wavepool-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "造浪池浪型编排与 WebGPU 预演系统 (TypeScript + WebGPU + IndexedDB)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/run-verify.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.55.0",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}
